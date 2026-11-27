@@ -8,17 +8,17 @@ class Themes {
     colorScheme: const ColorScheme(
       brightness: Brightness.light,
 
-      primary: AppColors.primary600,
-      onPrimary: AppColors.neutralDark,
+      primary: AppColors.lightPrimary,
+      onPrimary: AppColors.lightOnPrimary,
 
-      secondary: AppColors.secondary600,
-      onSecondary: AppColors.neutralDark,
+      secondary: AppColors.secondary,
+      onSecondary: AppColors.onSecondary,
 
-      error: AppColors.accent600,
-      onError: AppColors.neutralDark,
+      error: AppColors.error,
+      onError: AppColors.onError,
 
-      surface: AppColors.primary100,
-      onSurface: AppColors.neutralDark,
+      surface: AppColors.lightSurface,
+      onSurface: AppColors.lightOnSurface,
     ),
   );
 
@@ -28,17 +28,17 @@ class Themes {
     colorScheme: const ColorScheme(
       brightness: Brightness.dark,
 
-      primary: AppColors.primary600,
-      onPrimary: AppColors.neutralDark,
+      primary: AppColors.darkPrimary,
+      onPrimary: AppColors.darkOnPrimary,
 
-      secondary: AppColors.secondary600,
-      onSecondary: AppColors.neutralDark,
+      secondary: AppColors.secondary,
+      onSecondary: AppColors.onSecondary,
 
-      error: AppColors.accent600,
-      onError: AppColors.neutralDark,
+      error: AppColors.error,
+      onError: AppColors.onError,
 
-      surface: AppColors.neutralDark,
-      onSurface: AppColors.primary100,
+      surface: AppColors.darkSurface,
+      onSurface: AppColors.darkOnSurface,
     ),
   );
 }

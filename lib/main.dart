@@ -31,13 +31,3 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
-// whatsapp farbpalette
-  // Rolle	Light	Dark
-  // primary (Header, Buttons)	0xFF008069	0xFF00A884
-  // onPrimary	0xFFFFFFFF	0xFF111B21
-  // secondary (das typische WhatsApp-Grün)	0xFF25D366	0xFF25D366
-  // onSecondary	0xFF111B21	0xFF111B21
-  // surface (Hintergrund)	0xFFFFFFFF	0xFF111B21
-  // onSurface (Text)	0xFF111B21	0xFFE9EDEF
-  // error	0xFFEA0038	0xFFEA0038

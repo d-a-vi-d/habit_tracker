@@ -41,9 +41,8 @@ class CustomPage extends StatelessWidget {
               padding: const EdgeInsets.only(bottom: 16, right: 8),
               child: FloatingActionButton(
                 onPressed: onFabPressed,
-                backgroundColor: AppColors.primary400,
                 shape: const CircleBorder(),
-                child: const Icon(Icons.add, color: AppColors.neutralLight),
+                child: const Icon(Icons.add),
               ),
             )
           : null,

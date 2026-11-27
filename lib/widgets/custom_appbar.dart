@@ -23,7 +23,8 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
             ? IconButton(icon: const Icon(Icons.arrow_back), onPressed: onBack)
             : Navigator.canPop(context)
             ? const BackButton()
-            : Image.asset('assets/images/logo6.png'),
+            : null,
+        // Image.asset('assets/images/logo6.png'),
         title: Navigator.canPop(context)
             ? Row(
                 children: [

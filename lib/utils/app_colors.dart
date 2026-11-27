@@ -1,32 +1,23 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  // Primary / Orange
-  static const Color primary50 = Color(0xFFFFF4EC);
-  static const Color primary100 = Color(0xFFFFE3CC);
-  static const Color primary200 = Color(0xFFFFC299);
-  static const Color primary400 = Color(0xFFF48C47);
+  AppColors._();
 
-  static const Color primary600 = Color(0xFFDC6803);
+  // Light
+  static const lightPrimary = Color(0xFF008069);
+  static const lightOnPrimary = Color(0xFFFFFFFF);
+  static const lightSurface = Color(0xFFFFFFFF);
+  static const lightOnSurface = Color(0xFF111B21);
 
-  // Secondary / Teal
-  static const Color secondary50 = Color(0xFFE6FAF6);
-  static const Color secondary100 = Color(0xFFC0EFE5);
-  static const Color secondary200 = Color(0xFF8ADFCC);
-  static const Color secondary400 = Color(0xFF2FA08A);
-  static const Color secondary600 = Color(0xFF217C69);
+  // Dark
+  static const darkPrimary = Color(0xFF00A884);
+  static const darkOnPrimary = Color(0xFF111B21);
+  static const darkSurface = Color(0xFF111B21);
+  static const darkOnSurface = Color(0xFFE9EDEF);
 
-  // Accent / Coral
-  static const Color accent50 = Color(0xFFFFF1F0);
-  static const Color accent100 = Color(0xFFFFD6D3);
-  static const Color accent200 = Color(0xFFFFA9A3);
-  static const Color accent400 = Color(0xFFF76C5E);
-  static const Color accent600 = Color(0xFFD53939);
-
-  // Neutrals
-  static const Color neutralLight = Color(0xFFFDFBF9);
-  static const Color neutralMid = Color(0xFFD9D9D9);
-  static const Color neutralDark = Color(0xFF2E2E2E);
+  // In beiden Modi gleich
+  static const secondary = Color(0xFF25D366);
+  static const onSecondary = Color(0xFF111B21);
+  static const error = Color(0xFFEA0038);
+  static const onError = Color(0xFFFFFFFF);
 }
-
-// Logo color: 0xFFFD653D
